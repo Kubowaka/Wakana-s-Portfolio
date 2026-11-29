@@ -1,0 +1,601 @@
+@use "main" as *;
+
+// ========================================
+// WORK DETAIL PAGE
+// ========================================
+
+.work-detail {
+  padding-top: 90px;
+  overflow: hidden;
+}
+
+// ========================================
+// PAGE HEADING
+// ========================================
+
+.work-heading {
+  padding: 65px 20px 35px;
+
+  &__inner {
+    width: min(100%, $max-width);
+    margin: 0 auto;
+  }
+
+  &__en {
+    color: $purple;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+  }
+
+  &__title {
+    margin-top: 15px;
+    color: $navy;
+    font-family: "Yu Mincho", serif;
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+  }
+
+  &__sub {
+    margin-top: 8px;
+    color: $text-light;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+  }
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: 30px;
+
+  color: $text-light;
+  font-size: 12px;
+  transition: color 0.3s;
+
+  &:hover {
+    color: $purple;
+  }
+
+  span {
+    color: $pink;
+  }
+}
+
+// ========================================
+// PROJECT PREVIEW
+// ========================================
+
+.work-preview {
+  position: relative;
+  padding: 55px 20px 100px;
+
+  &__inner {
+    position: relative;
+    width: min(100%, 1050px);
+    margin: 0 auto;
+  }
+
+  &__decoration {
+    position: absolute;
+    top: 60px;
+    right: -70px;
+
+    width: 260px;
+    height: 260px;
+
+    background: $pink-light;
+    border-radius: 60% 40% 50% 50%;
+
+    z-index: -1;
+  }
+
+  &__frame {
+    position: relative;
+    padding: 12px;
+
+    background: $white;
+    border-radius: 12px;
+
+    box-shadow: 0 15px 45px rgba(23, 25, 79, 0.08);
+  }
+
+  &__browser {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+
+    height: 30px;
+    padding: 0 10px;
+
+    span {
+      width: 7px;
+      height: 7px;
+      background: $purple-light;
+      border-radius: 50%;
+    }
+  }
+
+  &__caption {
+    margin-top: 18px;
+    color: $text-light;
+    font-size: 12px;
+    text-align: center;
+  }
+}
+
+.iframe-wrapper {
+  width: 100%;
+  height: 550px;
+
+  overflow: hidden;
+  border: 1px solid $border;
+  border-radius: 5px;
+
+  iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+}
+
+
+// ========================================
+// CONCEPT + OVERVIEW
+// ========================================
+
+.work-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+
+  width: min(100%, $max-width);
+  margin: 0 auto;
+  padding: 100px 20px;
+  align-items: start;
+}
+
+.work-intro-grid .section-heading,
+.work-features .section-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: 30px;
+
+  &::before {
+    content: "";
+    display: block;
+    width: 18px;
+    height: 2px;
+    margin-top: 12px;
+    flex-shrink: 0;
+    background: $pink;
+  }
+
+  .section-heading__en {
+    color: $navy;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-style: italic;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    line-height: 1.4;
+  }
+
+  .section-heading__ja {
+    margin-top: 5px;
+    color: $text-light;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+  }
+}
+// ========================================
+// CONCEPT
+// ========================================
+
+.work-concept {
+  padding: 0;
+  border-right: 1px solid $border;
+
+  &__inner {
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+.concept-content {
+  display: block;
+  padding: 20px;
+
+
+  h2 {
+    margin-top: 20px;
+
+    color: $navy;
+    font-family: "Yu Mincho", serif;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.8;
+  }
+
+  p {
+    margin-top: 22px;
+    color: $text-light;
+    font-size: 13px;
+    line-height: 2.3;
+  }
+}
+
+// ========================================
+// OVERVIEW
+// ========================================
+
+.work-overview {
+  padding: 0;
+  background: $white;
+
+  &__inner {
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+.overview-card {
+  display: block;
+  padding: 35px;
+
+  background: $white;
+  border-radius: 8px;
+
+  box-shadow: 0 10px 35px rgba(23, 25, 79, 0.04);
+
+  &__details {
+    display: flex;
+    align-items: center;
+
+    dl {
+      width: 100%;
+    }
+
+    dl > div {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 15px;
+
+      padding: 18px 0;
+      border-bottom: 1px solid $border;
+    }
+
+    dt {
+      color: $navy;
+      font-family: Georgia, serif;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+    }
+
+    dd {
+      color: $text;
+      font-size: 12px;
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: $purple;
+      border-bottom: 1px solid $purple-light;
+    }
+  }
+}
+
+// ========================================
+// FEATURES
+// ========================================
+
+.work-features {
+  padding: 80px 20px;
+  background: $off-white;
+
+  &__inner {
+    width: min(100%, $max-width);
+    margin: 0 auto;
+  }
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+
+  margin-top: 30px;
+
+  background: $white;
+  border-radius: 8px;
+}
+
+.feature-card {
+  padding: 25px 22px;
+  background: $white;
+  border: 1px solid #eee7ef;
+  border-radius: 14px;
+  text-align: left;
+
+  &:not(:last-child) {
+    border-right: 1px solid $border;
+  }
+
+  &__number {
+    color: $pink;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 50px;
+    height: 50px;
+    margin: 18px auto;
+
+    color: $purple;
+    background: $purple-light;
+    border-radius: 50%;
+
+    font-size: 23px;
+  }
+
+  h3 {
+    color: $navy;
+    font-size: 15px;
+    font-weight: 500;
+  }
+
+  p {
+    margin-top: 12px;
+    color: $text-light;
+    font-size: 12px;
+    line-height: 2.2;
+  }
+}
+
+// ========================================
+// RESPONSIVE
+// ========================================
+
+@media (max-width: 480px) {
+  .overview-card {
+    &__details {
+      dl > div {
+        grid-template-columns: 85px 1fr;
+        gap: 10px;
+      }
+    }
+  }
+}
+
+// ========================================
+// NEXT PROJECT
+// ========================================
+
+.work-next {
+  position: relative;
+  overflow: hidden;
+
+  padding: 100px 20px;
+
+  background: $pink-light;
+
+  border-radius: 45% 45% 0 0 / 8% 8% 0 0;
+
+  text-align: center;
+
+  &__inner {
+    position: relative;
+    z-index: 1;
+  }
+
+  &__en {
+    color: $purple;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+  }
+
+  h2 {
+    margin-top: 25px;
+
+    color: $navy;
+    font-family: "Yu Mincho", serif;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.8;
+  }
+
+  p:not(.work-next__en) {
+    margin-top: 20px;
+    color: $text-light;
+    font-size: 13px;
+  }
+
+  .button {
+    margin-top: 35px;
+  }
+}
+
+// ========================================
+// FOOTER
+// ========================================
+
+.footer {
+  padding: 35px 20px;
+
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: min(100%, $max-width);
+    margin: 0 auto;
+  }
+
+  &__copyright {
+    color: $text-light;
+    font-family: Georgia, serif;
+    font-size: 10px;
+    letter-spacing: 0.05em;
+  }
+}
+
+// ========================================
+// RESPONSIVE
+// ========================================
+
+// TABLET & MOBILE
+@media (max-width: 768px) {
+  // 全体
+  .work-detail {
+    padding-top: 75px;
+  }
+
+  // ページタイトル
+  .work-heading {
+    padding: 45px 20px 30px;
+  }
+
+  // LIVE PREVIEW
+  .work-preview {
+    padding: 35px 15px 65px;
+
+    &__decoration {
+      right: -50px;
+      width: 160px;
+      height: 160px;
+    }
+  }
+
+  .iframe-wrapper {
+    height: 420px;
+  }
+
+  // CONCEPT + OVERVIEW
+  .work-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 55px;
+    padding: 70px 25px;
+  }
+
+  // CONCEPT
+  .work-intro-grid .work-concept {
+    padding: 0 0 45px;
+    border-right: none;
+    border-bottom: 1px solid $border;
+  }
+
+  .concept-content {
+    padding: 0;
+
+    h2 {
+      font-size: 25px;
+    }
+  }
+
+  // OVERVIEW
+  .overview-card {
+    padding: 28px 25px;
+  }
+
+  // FEATURES
+  .work-features {
+    padding: 60px 20px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .feature-card {
+    padding: 25px;
+
+    &:not(:last-child) {
+      border-right: 1px solid #eee7ef;
+      border-bottom: 1px solid #eee7ef;
+    }
+  }
+
+  // NEXT PROJECT
+  .work-next {
+    padding: 80px 20px;
+
+    h2 {
+      font-size: 25px;
+    }
+  }
+
+  // FOOTER
+  .footer__inner {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+}
+
+// SMALL MOBILE
+@media (max-width: 480px) {
+  // LIVE PREVIEW
+  .iframe-wrapper {
+    height: 350px;
+  }
+
+  // CONCEPT + OVERVIEW
+  .work-intro-grid {
+    padding: 55px 20px;
+    gap: 45px;
+  }
+
+  .work-intro-grid .section-heading__en,
+  .work-features .section-heading__en {
+    font-size: 19px;
+  }
+
+  // OVERVIEW
+  .overview-card {
+    padding: 22px 18px;
+
+    &__details {
+      dl > div {
+        grid-template-columns: 80px 1fr;
+        gap: 10px;
+      }
+    }
+  }
+
+  // CONCEPT
+  .concept-content {
+    h2 {
+      font-size: 23px;
+    }
+
+    p {
+      font-size: 12px;
+      line-height: 2.2;
+    }
+  }
+
+  // FEATURES
+  .feature-card {
+    padding: 22px 20px;
+  }
+
+  // NEXT PROJECT
+  .work-next h2 {
+    font-size: 23px;
+  }
+}

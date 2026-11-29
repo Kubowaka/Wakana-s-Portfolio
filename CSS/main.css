@@ -1,0 +1,488 @@
+@charset "UTF-8";
+/*------ 全体 ------*/
+body {
+  color: #444;
+  font-family: "Noto Serif JP", serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  padding-inline: 40px;
+  margin-inline: auto;
+}
+
+.section {
+  padding: 120px 50px;
+}
+
+/*-----各セクション共有-----*/
+.section-title {
+  font-size: 20px;
+  writing-mode: vertical-rl;
+  font-weight: 100;
+  text-align: center;
+  margin: 30px 0;
+}
+
+/* ================= ヘッダー ================= */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
+.header .header-nav {
+  position: absolute;
+  top: 0;
+  right: 80px;
+  z-index: 10;
+  text-shadow: 1px 2px 2px rgba(0, 0, 0, 0.5);
+}
+.header .header-nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+.header .header-nav ul a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* ================= メインビジュアル ================= */
+.mainvisual {
+  position: relative;
+  min-height: 800px;
+  overflow: hidden;
+}
+
+.mainvisual-image {
+  background-image: url("../img/mainvisual-top.jpg");
+  background-size: cover;
+  position: absolute;
+  right: 0;
+  width: 60%;
+  height: 800px;
+}
+
+.mainvisual-left {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  top: 400px;
+  left: 10px;
+}
+.mainvisual-left img {
+  width: 100%;
+}
+
+.mainvisual-right {
+  position: absolute;
+  top: 200px;
+  right: -100px;
+}
+
+/*--- メインビジュアル 文字 ---*/
+.mainvisual-text {
+  padding: 0 100px;
+}
+.mainvisual-text p {
+  position: absolute;
+  top: 410px;
+  left: 30px;
+  line-height: 1.4;
+  max-width: 600px;
+}
+.mainvisual-text h1 {
+  font-size: 48px;
+  line-height: 1;
+  position: absolute;
+  width: 500px;
+  top: 480px;
+  left: 270px;
+}
+
+/* ================= 自己紹介 ================= */
+.about {
+  height: 500px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-left {
+  width: 60%;
+  position: relative;
+}
+.about-left .about-img1 {
+  position: absolute;
+  bottom: 0px;
+}
+.about-left .about-img2 {
+  border-radius: 50%;
+  position: absolute;
+  width: 500px;
+  top: 130px;
+  left: 200px;
+  z-index: 10px;
+}
+
+.about-right {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.about-right p {
+  display: inline-block;
+  width: 450px;
+  line-height: 1.6;
+}
+.about-right .cycle1 {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 100px;
+  height: 100px;
+}
+.about-right .cycle2 {
+  position: absolute;
+  top: 110px;
+  right: 100px;
+  width: 80px;
+  height: 80px;
+}
+
+/* ================= 強み ================= */
+.section-title_features {
+  font-size: 20px;
+  writing-mode: vertical-rl;
+  font-weight: 100;
+  text-align: center;
+  margin: 30px 0;
+  position: relative;
+}
+.section-title_features:before, .section-title_features:after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  display: inline-block;
+  width: 200px;
+  height: 1px;
+  background-color: #666;
+}
+.section-title_features::before {
+  left: -250px;
+  top: 50%;
+}
+.section-title_features::after {
+  right: -250px;
+  top: 50%;
+}
+
+.features {
+  background-image: url("../img/strongs-back.jpg");
+  background-size: cover; /* 要素全体に背景を敷き詰める（object-fit: coverの代わり） */
+  background-position: center bottom; /* 中央の「下側」を基準に映す（上や左右が少し切れる） */
+  background-repeat: no-repeat;
+  height: 650px;
+}
+.features .features-contents {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 60px;
+}
+.features .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.feature-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+
+.feature-box {
+  text-align: center;
+}
+
+/* ================= 作品 ================= */
+.section-title_works {
+  font-size: 20px;
+  writing-mode: vertical-rl;
+  font-weight: 100;
+  text-align: center;
+  margin: 30px 0;
+  position: relative;
+}
+.section-title_works:before, .section-title_works:after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  display: inline-block;
+  width: 200px;
+  height: 1px;
+  background-color: #fdfdfd;
+}
+.section-title_works::before {
+  left: -250px;
+  top: 50%;
+}
+.section-title_works::after {
+  right: -250px;
+  top: 50%;
+}
+
+.works {
+  background: #0c0b42;
+  color: white;
+  padding-block: 80px;
+}
+.works .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.works-list {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.work-box {
+  border-radius: 16px;
+  overflow: hidden;
+  color: #444;
+}
+
+.work-image {
+  height: 250px;
+  background: #bbb;
+  border-radius: 16px;
+}
+
+.work-content {
+  background: white;
+  border-radius: 16px;
+  padding: 5px;
+  margin-top: -70px;
+  margin-right: 10px;
+  max-width: 330px;
+}
+
+/* ================= 対応可能スキル ================= */
+.slill-contents {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  padding: 80px 100px 50px;
+  margin-inline: auto;
+  align-items: center;
+}
+
+.skill-list {
+  width: 50%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.skill-list .skill-card {
+  aspect-ratio: 1/1;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+.skill-list .skill-card i {
+  padding: 20px;
+  border-radius: 50%;
+}
+.skill-list .skill-card i.icon-html {
+  background-color: rgba(202, 188, 239, 0.3254901961);
+}
+.skill-list .skill-card i.icon-js {
+  background-color: rgba(186, 234, 255, 0.3333333333);
+}
+.skill-list .skill-card i.icon-react {
+  background-color: rgba(255, 223, 136, 0.3411764706);
+}
+.skill-list .skill-card i.icon-figma {
+  background-color: rgba(188, 239, 197, 0.2901960784);
+}
+.skill-list .skill-card i.icon-wp {
+  background-color: rgba(205, 121, 211, 0.3607843137);
+}
+
+.skill-text {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.skill-text p {
+  padding-inline: 20px;
+}
+
+/* ================= 制作の流れ ================= */
+.flow {
+  padding-block: 80px;
+  display: flex;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.flow-left {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.flow-left p {
+  padding-inline: 15px;
+}
+
+.flow-right {
+  width: 70%;
+  /*縦線*/
+  position: relative;
+}
+.flow-right::after {
+  content: "";
+  position: absolute;
+  left: 24px;
+  top: 30px;
+  bottom: 35px;
+  z-index: 1;
+  width: 2px;
+  background-color: #c989b9;
+}
+.flow-right .flow-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  /*線より上へ配置*/
+  position: relative;
+  z-index: 2;
+}
+.flow-right .flow-item.flow-item:last-child {
+  margin-bottom: 0;
+}
+.flow-right .flow-item span {
+  width: 50px;
+  height: 50px;
+  background: #ffb9e2;
+  border-radius: 50%;
+  color: #c989b9;
+  /*数字の位置調整*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+.flow-right .flow-item h3 {
+  color: #c989b9;
+  font-weight: lighter;
+  margin-bottom: 0;
+}
+.flow-right .flow-item p {
+  margin-top: 3px;
+}
+
+/* ================= お問い合わせ & フッター ================= */
+.contact {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.5)), url("../img/mainvisual.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 0 20px;
+}
+
+.cotact-box {
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 50px;
+}
+
+.contact-left {
+  width: 30%;
+  padding-inline: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+}
+.contact-left p {
+  border-top: 2px solid white;
+  padding-top: 10px;
+}
+
+.contact-form {
+  width: 70%;
+  width: 420px;
+  background-color: white;
+  padding: 50px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #999;
+  padding: 16px 0;
+  margin-bottom: 30px;
+  background: transparent;
+}
+
+.contact-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+.contact-form button {
+  width: 140px;
+  height: 45px;
+  border: none;
+  border-radius: 999px;
+  background: #ddd;
+  cursor: pointer;
+  display: block;
+  margin: auto;
+}
+
+/* ======= フッター ======= */
+.footer {
+  color: white;
+}
+.footer ul {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  list-style: none;
+}
+
+/* ================= RESPONSIVE ================= *//*# sourceMappingURL=main.css.map */

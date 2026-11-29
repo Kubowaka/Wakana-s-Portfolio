@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wakana's Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Kiwi+Maru&family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP&family=Raleway:ital,wght@0,100..900;1,100..900&family=RocknRoll+One&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&family=UoqMunThenKhung&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="./CSS/style.css" />
+  </head>
+
+  <body>
+    <!-- =========================
+     HEADER
+========================== -->
+    <div id="header-container"></div>
+
+    <main class="work-detail">
+      <!-- =========================
+       PAGE TITLE
+  ========================== -->
+      <section class="work-heading">
+        <div class="work-heading__inner">
+          <p class="work-heading__en">WORKS / PROJECT DETAIL</p>
+
+          <h1 class="work-heading__title" id="project-title"></h1>
+
+          <p class="work-heading__sub" id="project-subtitle"></p>
+
+          <a href="index.html#works" class="back-link">
+            <span>←</span>
+            制作実績一覧へ戻る
+          </a>
+        </div>
+      </section>
+
+      <!-- =========================
+       PROJECT VISUAL
+  ========================== -->
+      <section class="work-preview">
+        <div class="work-preview__inner">
+          <div class="work-preview__decoration"></div>
+
+          <div class="work-preview__frame">
+            <div class="work-preview__browser">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <div class="iframe-wrapper">
+              <iframe
+                id="project-iframe"
+                src="#"
+                title="制作サイトのプレビュー"
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+     CONCEPT ＋ OVERVIEW
+========================== -->
+      <div class="work-intro-grid">
+        <!-- CONCEPT：左側 -->
+        <section class="work-concept">
+          <div class="work-concept__inner">
+            <div class="section-heading">
+              <div>
+                <p class="section-heading__en">Concept</p>
+                <p class="section-heading__ja">制作の背景・目的</p>
+              </div>
+            </div>
+
+            <div class="concept-content">
+              <div class="concept-content__text">
+                <h2 id="concept-title"></h2>
+
+                <p id="concept-description-1"></p>
+
+                <p id="concept-description-2"></p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- OVERVIEW：右側 -->
+        <section class="work-overview section">
+          <div class="work-overview__inner">
+            <div class="section-heading">
+              <div>
+                <p class="section-heading__en">Overview</p>
+                <p class="section-heading__ja">制作概要</p>
+              </div>
+            </div>
+
+            <div class="overview-card">
+              <div class="overview-card__details">
+                <dl>
+                  <div>
+                    <dt>PROJECT</dt>
+                    <dd id="project-name"></dd>
+                  </div>
+
+                  <div>
+                    <dt>URL</dt>
+                    <dd>
+                      <a
+                        id="project-link"
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        公開サイトを見る ↗
+                      </a>
+                    </dd>
+                  </div>
+
+                  <div>
+                    <dt>制作範囲</dt>
+                    <dd id="project-scope"></dd>
+                  </div>
+
+                  <div>
+                    <dt>使用技術</dt>
+                    <dd id="project-tools"></dd>
+                  </div>
+
+                  <div>
+                    <dt>制作期間</dt>
+                    <dd id="project-period"></dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- =========================
+     FEATURES
+========================== -->
+      <section class="work-features section">
+        <div class="work-features__inner">
+          <div class="section-heading">
+            <div>
+              <p class="section-heading__en">Features</p>
+              <p class="section-heading__ja">主な機能</p>
+            </div>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <span class="feature-card__number">01</span>
+              <div class="feature-card__icon" id="feature-1-icon"></div>
+              <h3 id="feature-1-title"></h3>
+              <p id="feature-1-description"></p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-card__number">02</span>
+              <div class="feature-card__icon" id="feature-2-icon"></div>
+              <h3 id="feature-2-title"></h3>
+              <p id="feature-2-description"></p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-card__number">03</span>
+              <div class="feature-card__icon" id="feature-3-icon"></div>
+              <h3 id="feature-3-title"></h3>
+              <p id="feature-3-description"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+       NEXT PROJECT
+  ========================== -->
+      <section class="work-next">
+        <div class="work-next__inner">
+          <p class="work-next__en">THANK YOU FOR VIEWING</p>
+
+          <h2>
+            ご覧いただき<br />
+            ありがとうございました。
+          </h2>
+
+          <p>その他の制作実績もぜひご覧ください。</p>
+
+          <a href="index.html#works" class="button button--works">
+            制作実績一覧へ戻る
+            <span>→</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================
+     FOOTER
+========================== -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <a href="index.html" class="logo">
+          <span class="logo__name">Wakana</span>
+          <span class="logo__sub">Web Portfolio</span>
+        </a>
+
+        <p class="footer__copyright">
+          © 2026 Wakana Portfolio. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="./JS/main.js"></script>
+    <script src="./JS/works.js"></script>
+  </body>
+</html>
