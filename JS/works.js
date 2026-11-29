@@ -56,8 +56,8 @@ const projects = {
     tools: "Figma / HTML / CSS / JavaScript / GitHub",
     period: "約2カ月",
 
-    siteUrl: "#",
-    siteLink: "https://tabi-app-8c710.web.app/",
+    siteUrl: "https://kubowaka.github.io/Wakana-s-Portfolio/",
+    siteLink: "https://kubowaka.github.io/Wakana-s-Portfolio/",
 
     // CONCEPT
     concept: {
